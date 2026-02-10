@@ -1,7 +1,3 @@
-
-# Cognivault
-Content-Based Multimedia Database Search using PostgreSQL and ML
-
 # 🔍 Cognivault: Content-Based Multimedia Search
 
 A content-based multimedia retrieval system that allows users to search for similar images, videos, or audio files based on content using PostgreSQL with pgvector extension.
